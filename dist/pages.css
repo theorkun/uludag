@@ -135,9 +135,11 @@ html{scroll-padding-top:24px}
 
 /* Institutional introduction for municipal cooperation. */
 .union-intro{position:relative;overflow:hidden;background:#f5f8f5}
+.union-intro::before{content:'';position:absolute;inset:0 0 0 auto;width:75%;background:url('assets/adana-siluet.svg') right bottom/auto 180px no-repeat;opacity:.3;pointer-events:none}
 
 .union-intro .strip-inner{position:relative;min-height:210px;padding-block:32px;justify-content:space-between;gap:32px}
 .union-intro .strip-label{font-size:13px;letter-spacing:1.7px;color:#286351}
 .union-intro .strip-inner p{font:500 clamp(28px,3.2vw,40px)/1.18 var(--serif);letter-spacing:-.5px;margin-top:12px;color:var(--forest)}
 .union-intro .strip-inner>a{display:inline-block;flex-shrink:0;align-self:flex-start;margin-top:8px;font-size:14px;background:#f5f8f5e6}
 @media(max-width:650px){.union-intro .strip-inner{min-height:235px;align-items:flex-start;gap:18px;padding-block:28px}.union-intro .strip-inner>a{margin-top:0}.union-intro .strip-inner p{font-size:30px}}
+@media(max-width:650px){.union-intro::before{width:100%;opacity:.2;background-size:auto 140px}}

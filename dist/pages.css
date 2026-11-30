@@ -139,7 +139,7 @@ html{scroll-padding-top:24px}
 
 .union-intro .strip-inner{position:relative;min-height:210px;padding-block:32px;justify-content:space-between;gap:32px}
 .union-intro .strip-label{font-size:13px;letter-spacing:1.7px;color:#286351}
-.union-intro .strip-inner p{font:500 clamp(28px,3.2vw,40px)/1.18 var(--serif);letter-spacing:-.5px;margin-top:12px;color:var(--forest)}
+.union-intro .strip-inner p{font:400 clamp(25px,2.6vw,35px)/1.45 var(--font);letter-spacing:-.8px;margin-top:16px;color:var(--forest);text-wrap:balance}
 .union-intro .strip-inner>a{display:inline-block;flex-shrink:0;align-self:flex-start;margin-top:8px;font-size:14px;background:#f5f8f5e6}
-@media(max-width:650px){.union-intro .strip-inner{min-height:235px;align-items:flex-start;gap:18px;padding-block:28px}.union-intro .strip-inner>a{margin-top:0}.union-intro .strip-inner p{font-size:30px}}
+@media(max-width:650px){.union-intro .strip-inner{min-height:235px;align-items:flex-start;gap:18px;padding-block:28px}.union-intro .strip-inner>a{margin-top:0}.union-intro .strip-inner p{font-size:26px;letter-spacing:-.5px}}
 @media(max-width:650px){.union-intro::before{width:100%;opacity:.2;background-size:auto 140px}}

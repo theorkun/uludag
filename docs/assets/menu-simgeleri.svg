@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-  <symbol id="baskan" viewBox="0 0 48 48"><path d="M24 3L30 9H39V18L45 24L39 30V39H30L24 45L18 39H9V30L3 24L9 18V9H18Z" stroke-opacity=".35"/><circle cx="24" cy="20" r="6"/><path d="M14 34C15 25 33 25 34 34M19 10H29"/></symbol>
-  <symbol id="calismalar" viewBox="0 0 48 48"><path d="M24 3L30 9H39V18L45 24L39 30V39H30L24 45L18 39H9V30L3 24L9 18V9H18Z" stroke-opacity=".35"/><path d="M13 34H35M15 34V20L24 14L33 20V34M12 20H36M21 34V27H27V34M19 23H20M28 23H29"/></symbol>
-  <symbol id="album" viewBox="0 0 48 48"><path d="M24 3L30 9H39V18L45 24L39 30V39H30L24 45L18 39H9V30L3 24L9 18V9H18Z" stroke-opacity=".35"/><rect x="13" y="15" width="22" height="19" rx="1"/><circle cx="28" cy="21" r="2.5"/><path d="M13 30L21 23L28 30L31 27L35 31"/></symbol>
-  <symbol id="iletisim" viewBox="0 0 48 48"><path d="M24 3L30 9H39V18L45 24L39 30V39H30L24 45L18 39H9V30L3 24L9 18V9H18Z" stroke-opacity=".35"/><rect x="12" y="16" width="24" height="17" rx="1"/><path d="M13 17L24 26L35 17M13 32L20 25M35 32L28 25"/></symbol>
-</svg>

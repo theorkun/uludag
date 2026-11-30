@@ -55,3 +55,9 @@ Fotoğraflar gerçek kişiye ve resmî etkinliklere aittir; yapay portre veya te
 - Pamuk ve portakal açıklamaları, çizimdeki tarım ve narenciye motiflerini anlatır; sayısal üretim veya tarih iddiası içermez.
 
 Etkileşim: fare veya kalem ile üzerine gelme, klavye odağı ve dokunarak açıp kapatma desteklenir. Kullanıcı hareketi azaltmayı seçmişse animasyonlar durur. Çizim sanatsal bir kompozisyondur; sıcak noktalar bu kompozisyona göre hizalanmıştır.
+
+## Seyhan Nehri etkileşimi
+
+Seyhan Nehri bilgi kartı: Adana'dan geçerek Akdeniz'e ulaşması ve Seyhan-Yüreğir arasındaki konumu için kaynak: https://www.seyhan.gov.tr/iklim-ve-bitki-ortusu
+
+Nehre tıklama veya dokunma su akışını açıp kapatır. Kart içindeki düğme ve Escape de durdurmayı destekler. Su katmanı yalnızca çizimde nehre karşılık gelen alana kırpılır. Sekme görünmez olduğunda ve çizim ekrandan çıktığında animasyon duraklar; hareket azaltma tercihi etkinse akış yerine sabit vurgu gösterilir.

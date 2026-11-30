@@ -24,10 +24,24 @@
       <div class="container strip-inner"><div><span class="strip-label">ÇUKUROVA BELEDİYELER BİRLİĞİ</span><p>Yerel yönetimler arasında<br>dayanışma ve iş birliği.</p></div></div>
       <div class="city-explorer" aria-label="Adana çizimini keşfedin">
         <img class="union-illustration" src="assets/adana-kultur-cizimi-v2.jpg" alt="Adana’dan esinlenen cami, Büyük Saat ve Taşköprü çizimi; ön planda pamuk kozaları ve portakal dalları" width="1600" height="533" loading="lazy" decoding="async">
+        <svg class="city-river-flow" viewBox="0 0 1600 533" aria-hidden="true" focusable="false">
+          <defs>
+            <clipPath id="city-river-boundary"><path d="M320 444C510 433 1060 428 1286 443L1255 482L1186 507C973 535 703 531 484 510L402 484Z"></path></clipPath>
+            <pattern id="city-water-near" width="180" height="25" patternUnits="userSpaceOnUse"><path d="M-20 13Q5 5 30 13T80 13T130 13T180 13T230 13" fill="none" stroke="#f5fff9" stroke-width="1.8"/><path d="M20 21H56M114 5H142" stroke="#d1f0e4" stroke-width="1.2"/></pattern>
+            <pattern id="city-water-far" width="240" height="32" patternUnits="userSpaceOnUse"><path d="M-30 20Q5 10 40 20T110 20T180 20T250 20T320 20" fill="none" stroke="#4c9e99" stroke-width="1.2"/></pattern>
+          </defs>
+          <g clip-path="url(#city-river-boundary)">
+            <path d="M0 420H1600V533H0Z" fill="#56aea9" fill-opacity=".12"></path>
+            <g class="river-current river-current-far"><path d="M-240 420H1880V533H-240Z" fill="url(#city-water-far)"></path></g>
+            <g class="river-current river-current-near"><path d="M-180 420H1840V533H-180Z" fill="url(#city-water-near)"></path></g>
+            <g class="river-glints" fill="#fafff5"><ellipse cx="557" cy="472" rx="16" ry="1.2"/><ellipse cx="832" cy="498" rx="21" ry="1"/><ellipse cx="1106" cy="456" rx="13" ry="1.1"/></g>
+          </g>
+        </svg>
         <div class="city-hotspots">
           <button class="city-hit city-hit-cotton" data-city="pamuk" type="button" aria-label="Pamuk hakkında bilgi" aria-expanded="false" aria-controls="city-info"></button>
           <button class="city-hit city-hit-mosque" data-city="cami" type="button" aria-label="Sabancı Merkez Camii hakkında bilgi" aria-expanded="false" aria-controls="city-info"></button>
           <button class="city-hit city-hit-bridge" data-city="kopru" type="button" aria-label="Taşköprü hakkında bilgi" aria-expanded="false" aria-controls="city-info"></button>
+          <button class="city-hit city-hit-river" data-city="nehir" type="button" aria-label="Seyhan Nehri hakkında bilgi ve su akışı" aria-expanded="false" aria-pressed="false" aria-controls="city-info"></button>
           <button class="city-hit city-hit-clock" data-city="saat" type="button" aria-label="Büyük Saat hakkında bilgi" aria-expanded="false" aria-controls="city-info"></button>
           <button class="city-hit city-hit-orange" data-city="portakal" type="button" aria-label="Portakal hakkında bilgi" aria-expanded="false" aria-controls="city-info"></button>
         </div>
@@ -35,8 +49,10 @@
           <button class="city-info-close" type="button" aria-label="Bilgi kartını kapat">×</button>
           <span class="city-info-date"></span><h3 class="city-info-title"></h3><p class="city-info-text"></p>
           <a class="city-info-source" target="_blank" rel="noopener noreferrer" hidden>Bilginin kaynağı</a>
+          <button class="city-info-river-control" type="button" aria-pressed="false" hidden>Su akışını başlat</button>
         </div>
         <p class="city-hint">Objelerin üzerine gelin veya dokunun.</p>
+        <span class="city-river-status sr-only" role="status" aria-live="polite"></span>
       </div>
     </div>
 

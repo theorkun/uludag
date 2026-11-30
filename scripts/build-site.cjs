@@ -4,8 +4,8 @@ const root = path.resolve(__dirname, '..');
 const source = path.join(root, 'src');
 const pages = [
   { file: 'index.html', label: 'Ana Sayfa', description: 'Av. Bilal Uludağ’ın kişisel sitesi. Herkes İçin Herkese Göre Belediye. Birliğin Gücüyle. Kent yaşamı, çalışmalar ve buluşmalar. Sarıçam Belediye Başkanı ve Çukurova Belediyeler Birliği Başkanı.' },
-  { file: 'baskanimiz.html', label: 'Hakkında', description: 'Adana’dan başlayan bir yaşam: Av. Bilal Uludağ’ın eğitimi ve kamu hizmeti yolculuğu.' },
-  { file: 'calismalar.html', label: 'Çalışmalar', description: 'Çevre, kültür ve kent yaşamına değer katan çalışmalardan seçili başlıklar.' },
+  { file: 'baskanimiz.html', label: 'Hakkımda', description: 'Adana’dan başlayan bir yaşam: Av. Bilal Uludağ’ın eğitimi ve kamu hizmeti yolculuğu.' },
+  { file: 'calismalar.html', label: 'Projeler', description: 'Çevre, kültür ve kent yaşamına değer katan çalışmalardan seçili başlıklar.' },
   { file: 'gundem.html', label: 'Gündem', description: 'Haberler, kültür buluşmaları ve kent yaşamından gelişmeler.' },
   { file: 'album.html', label: 'Fotoğraf Albümü', description: 'Bilal Uludağ’ın çalışmalarından ve buluşmalarından fotoğraflar.' },
   { file: 'iletisim.html', label: 'İletişim', description: 'Görüş ve talepleriniz için Sarıçam Belediyesi iletişim kanalları.' }

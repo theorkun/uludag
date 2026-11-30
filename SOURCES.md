@@ -44,3 +44,14 @@ Fotoğraflar gerçek kişiye ve resmî etkinliklere aittir; yapay portre veya te
 `dist/assets/bilal-uludag-kapak-arka-plan.jpg`: Kullanıcının 27 Kasım 2026 tarihinde paylaştığı makam fotoğrafı. Ana sayfada düz turkuaz tanıtım kapağının sağında, büyük görsel olarak kullanılır; orijinal dosya değiştirilmemiştir.
 
 `dist/assets/bilal-uludag-ana-sayfa.jpg`: 27 Kasım 2026 tarihinde kullanıcı tarafından bu çalışma için paylaşılan fotoğraf. Ana sayfanın giriş alanında, tanıtım metninin yanında ve fotoğraf altı açıklaması olmadan kullanılır.
+
+## Adana çizimi üzerindeki bilgi kartları
+
+30 Kasım 2026 tarihinde kontrol edildi. Bilgi kartları `dist/city-explorer.js` dosyasında tanımlıdır.
+
+- Büyük Saat: yapımına 1881 yılında başlandı, 1882 yılında tamamlandı. Kaynak: https://www.kulturportali.gov.tr/portal/tarihin-taniklari--saat-kuleleri
+- Sabancı Merkez Camii: 1998 yılında hizmete açıldı. Kaynak: https://kulturportali.gov.tr/turkiye/adana/gezilecekyer/sabanci-merkez-cami
+- Taşköprü: Roma dönemi; ilk yapımını Hadrianus'a bağlayan kayıtlar bulunur. Kaynaklarda tarihlendirme farklılaştığı için kesin bir yapım yılı verilmez. Kaynak: https://www.kulturportali.gov.tr/turkiye/adana/gezilecekyer/tas-kopru
+- Pamuk ve portakal açıklamaları, çizimdeki tarım ve narenciye motiflerini anlatır; sayısal üretim veya tarih iddiası içermez.
+
+Etkileşim: fare veya kalem ile üzerine gelme, klavye odağı ve dokunarak açıp kapatma desteklenir. Kullanıcı hareketi azaltmayı seçmişse animasyonlar durur. Çizim sanatsal bir kompozisyondur; sıcak noktalar bu kompozisyona göre hizalanmıştır.

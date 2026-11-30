@@ -20,7 +20,25 @@
     <a href="#iletisim"><svg class="shortcut-icon" aria-hidden="true" width="48" height="48"><use href="assets/menu-simgeleri.svg#iletisim"></use></svg><span class="shortcut-title">İletişim</span><p>Görüş ve talepleriniz için</p></a>
   </nav>
 </section>
-    <div class="intro-strip union-intro"><div class="container strip-inner"><div><span class="strip-label">ÇUKUROVA BELEDİYELER BİRLİĞİ</span><p>Yerel yönetimler arasında<br>dayanışma ve iş birliği.</p></div></div><img class="union-illustration" src="assets/adana-kultur-cizimi-v2.jpg" alt="Adana’dan esinlenen cami, Büyük Saat ve Taşköprü çizimi; ön planda pamuk kozaları ve portakal dalları" width="1600" height="533" loading="lazy" decoding="async"></div>
+    <div class="intro-strip union-intro">
+      <div class="container strip-inner"><div><span class="strip-label">ÇUKUROVA BELEDİYELER BİRLİĞİ</span><p>Yerel yönetimler arasında<br>dayanışma ve iş birliği.</p></div></div>
+      <div class="city-explorer" aria-label="Adana çizimini keşfedin">
+        <img class="union-illustration" src="assets/adana-kultur-cizimi-v2.jpg" alt="Adana’dan esinlenen cami, Büyük Saat ve Taşköprü çizimi; ön planda pamuk kozaları ve portakal dalları" width="1600" height="533" loading="lazy" decoding="async">
+        <div class="city-hotspots">
+          <button class="city-hit city-hit-cotton" data-city="pamuk" type="button" aria-label="Pamuk hakkında bilgi" aria-expanded="false" aria-controls="city-info"></button>
+          <button class="city-hit city-hit-mosque" data-city="cami" type="button" aria-label="Sabancı Merkez Camii hakkında bilgi" aria-expanded="false" aria-controls="city-info"></button>
+          <button class="city-hit city-hit-bridge" data-city="kopru" type="button" aria-label="Taşköprü hakkında bilgi" aria-expanded="false" aria-controls="city-info"></button>
+          <button class="city-hit city-hit-clock" data-city="saat" type="button" aria-label="Büyük Saat hakkında bilgi" aria-expanded="false" aria-controls="city-info"></button>
+          <button class="city-hit city-hit-orange" data-city="portakal" type="button" aria-label="Portakal hakkında bilgi" aria-expanded="false" aria-controls="city-info"></button>
+        </div>
+        <div id="city-info" class="city-info" role="region" aria-label="Çizimdeki obje hakkında bilgi" aria-live="polite" hidden>
+          <button class="city-info-close" type="button" aria-label="Bilgi kartını kapat">×</button>
+          <span class="city-info-date"></span><h3 class="city-info-title"></h3><p class="city-info-text"></p>
+          <a class="city-info-source" target="_blank" rel="noopener noreferrer" hidden>Bilginin kaynağı</a>
+        </div>
+        <p class="city-hint">Objelerin üzerine gelin veya dokunun.</p>
+      </div>
+    </div>
 
     <section id="baskan" class="section about container" aria-labelledby="about-title">
       <div class="about-portrait"><div class="portrait-frame"><img src="assets/bilal-uludag-hakkimda-1920.jpg" srcset="assets/bilal-uludag-hakkimda-960.jpg 638w, assets/bilal-uludag-hakkimda-1920.jpg 1276w, assets/bilal-uludag-hakkimda-4k.jpg 2552w" sizes="(max-width:650px) min(340px, calc(100vw - 40px)), (max-width:1100px) 40vw, 420px" alt="Av. Bilal Uludağ, Türk bayrağı ve kurum bayrağının önünde" width="2552" height="3840" loading="lazy" decoding="async"></div><p>Av. Bilal Uludağ<span>Sarıçam Belediye Başkanı</span></p></div>

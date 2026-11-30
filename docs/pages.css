@@ -51,7 +51,7 @@ html{scroll-padding-top:24px}
 .hero .hero-institutions img{height:68px}
 .hero .hero-institutions .institution-municipality{padding:10px 14px}
 .hero .hero-institutions .institution-municipality img{height:112px}
-.hero .hero-institutions .institution-union img{height:auto;width:126px;max-height:68px}
+.hero .hero-institutions .institution-union img{height:auto;width:126px;max-height:68px;position:relative;top:-8px}
 .hero .button-teal{color:#06312c}
 .home-shortcuts{margin-block:0;padding-block:26px}
 .home-shortcuts span{font-family:var(--serif);font-size:25px;font-weight:400}

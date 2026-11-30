@@ -3,10 +3,10 @@ const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 const source = path.join(root, 'src');
 const pages = [
-  { file: 'index.html', label: 'Ana Sayfa', description: 'Sarıçam Belediye Başkanı Bilal Uludağ. Çalışmalar, buluşmalar ve kent yaşamından notlar.' },
-  { file: 'baskanimiz.html', label: 'Başkanımız', description: 'Av. Bilal Uludağ’ın yaşamı, eğitimi ve kamu hizmeti yolculuğu.' },
-  { file: 'calismalar.html', label: 'Çalışmalar', description: 'Sarıçam’ın geleceğine yönelik çalışmalardan seçili başlıklar.' },
-  { file: 'gundem.html', label: 'Gündem', description: 'Sarıçam’dan haberler, kültür buluşmaları ve kent yaşamından gelişmeler.' },
+  { file: 'index.html', label: 'Ana Sayfa', description: 'Av. Bilal Uludağ’ın kişisel sitesi. Adana için, hep birlikte. Kent yaşamı, çalışmalar ve buluşmalar. Sarıçam Belediye Başkanı ve Çukurova Belediyeler Birliği Başkanı.' },
+  { file: 'baskanimiz.html', label: 'Hakkında', description: 'Adana’dan başlayan bir yaşam: Av. Bilal Uludağ’ın eğitimi ve kamu hizmeti yolculuğu.' },
+  { file: 'calismalar.html', label: 'Çalışmalar', description: 'Çevre, kültür ve kent yaşamına değer katan çalışmalardan seçili başlıklar.' },
+  { file: 'gundem.html', label: 'Gündem', description: 'Haberler, kültür buluşmaları ve kent yaşamından gelişmeler.' },
   { file: 'album.html', label: 'Fotoğraf Albümü', description: 'Bilal Uludağ’ın çalışmalarından ve buluşmalarından fotoğraflar.' },
   { file: 'iletisim.html', label: 'İletişim', description: 'Görüş ve talepleriniz için Sarıçam Belediyesi iletişim kanalları.' }
 ];
@@ -23,7 +23,7 @@ for (const page of pages) {
   const heading = home || page.news ? '' : `<header class="page-intro container"><nav class="breadcrumbs" aria-label="Sayfa yolu"><a href="index.html">Ana Sayfa</a><span aria-hidden="true">/</span><span aria-current="page">${page.label}</span></nav><div class="page-heading"><span class="heading-motif" aria-hidden="true">${star}</span><div><h1>${page.label}</h1><p>${page.description}</p></div></div></header>`;
   const item = page.news;
   const content = item ? `<article class="article-page container"><nav class="breadcrumbs" aria-label="Sayfa yolu"><a href="index.html">Ana Sayfa</a><span aria-hidden="true">/</span><a href="gundem.html">Gündem</a></nav><header><p class="eyebrow">${escape(item.category)} · ${escape(item.date)}</p><h1>${escape(item.title)}</h1></header><img class="article-cover" src="${item.image}" alt="${escape(item.alt)}" width="800" height="533" fetchpriority="high"><div class="article-body">${item.paragraphs.map(p => `<p>${escape(p)}</p>`).join('')}<a class="text-link" href="${item.source}" target="_blank" rel="noopener noreferrer">Belediye kaynağında okuyun</a><div class="article-back"><a class="button button-dark" href="gundem.html">Tüm haberlere dönün</a></div></div></article>` : fs.readFileSync(path.join(source, page.file), 'utf8');
-  const title = home ? 'Bilal Uludağ · Sarıçam Belediye Başkanı' : page.label + ' · Bilal Uludağ';
+  const title = home ? 'Bilal Uludağ · Adana için, hep birlikte' : page.label + ' · Bilal Uludağ';
   const html = layout.replaceAll('{{TITLE}}', escape(title)).replaceAll('{{DESCRIPTION}}', escape(page.description)).replace('{{BODY_CLASS}}', home ? 'home-page' : 'inner-page').replace('{{MAIN}}', heading + content).replace(/<button\b([^>]*\bdata-news="([^"]+)"[^>]*)>([\s\S]*?)<\/button>/g, (_, attributes, key, body) => `<a href="haber-${key}.html"${attributes.replace(/\s*(?:data-news|type)="[^"]*"/g, '')}>${body}</a>`);
   fs.writeFileSync(path.join(root, 'dist', page.file), html.replace(/[ \t]+$/gm, ''));
 }
